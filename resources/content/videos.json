@@ -1,0 +1,122 @@
+{
+  "note": "IDs were matched to titles by the order they were sent, not verified by opening them (YouTube is blocked from the build environment). Open each ID once and check the title before using it. Never embed testimonial, celebrity, results, before/after or course promotion videos.",
+  "videos": [
+    {
+      "id": "9iqabr23yPY",
+      "title": "Sunscreen secrets: what you need to know",
+      "oldTitle": "Sunscreen Secrets: What You Need to Know",
+      "topic": "sun care",
+      "pages": [
+        "/treatments/pigmentation-melasma/",
+        "/skin-library/how-to-protect-your-skin-from-the-sun/",
+        "/dr-saloni-sinha/"
+      ],
+      "status": "approved by agency, doctor to check spoken claims"
+    },
+    {
+      "id": "SVwiFP1Cziw",
+      "title": "Melasma, explained",
+      "oldTitle": "#TodaysTopic #Melasma #MelasmaTreatment",
+      "topic": "melasma",
+      "pages": [
+        "/treatments/pigmentation-melasma/"
+      ],
+      "status": "approved by agency, doctor to check spoken claims"
+    },
+    {
+      "id": "UqLzCBZS8DQ",
+      "title": "The biggest acne myths",
+      "oldTitle": "Revealing the Biggest Acne Myths",
+      "topic": "acne",
+      "pages": [
+        "/treatments/acne/",
+        "/skin-library/understanding-acne-and-what-helps/",
+        "/dr-saloni-sinha/"
+      ],
+      "status": "approved by agency, doctor to check spoken claims"
+    },
+    {
+      "id": "KxLe-RGRA54",
+      "title": "Laser hair reduction, explained",
+      "oldTitle": "#TodaysTopic #LaserHairReduction",
+      "topic": "laser hair reduction",
+      "pages": [
+        "/treatments/laser-hair-reduction/",
+        "/skin-library/what-to-know-before-laser-hair-reduction/"
+      ],
+      "status": "approved by agency, doctor to check spoken claims"
+    },
+    {
+      "id": "hVGVlJQBhQg",
+      "title": "Anti-ageing, in plain words",
+      "oldTitle": "#TodaysTopic #Ageing #AntiAgeing",
+      "topic": "ageing",
+      "pages": [
+        "/dr-saloni-sinha/",
+        "/skin-library/"
+      ],
+      "status": "approved by agency, doctor to check spoken claims"
+    },
+    {
+      "id": "iOKCFeqQqTE",
+      "title": "Hair loss, explained",
+      "oldTitle": "#TodaysTopic #HairLoss #HairLossBuzz",
+      "topic": "hair loss",
+      "pages": [
+        "/treatments/hair-fall/",
+        "/skin-library/hair-fall-causes-and-when-to-get-checked/"
+      ],
+      "status": "approved by agency, doctor to check spoken claims"
+    },
+    {
+      "id": "59skEp3WjD8",
+      "title": "Hair loss: a growing problem",
+      "oldTitle": "Hair Loss...Growing Problem ...With Dr.Saloni Sinha",
+      "topic": "hair loss",
+      "pages": [
+        "/treatments/hair-fall/",
+        "/treatments/prp-hair/"
+      ],
+      "status": "approved by agency, doctor to check spoken claims"
+    },
+    {
+      "id": "2jcOE_aR1l8",
+      "title": "Microneedling radiofrequency for acne scars",
+      "oldTitle": "MNRF For Acne Scars | Aishanya AESTHETIC CENTRE",
+      "topic": "MNRF",
+      "pages": [
+        "/treatments/acne-scars/",
+        "/treatments/microneedling-mnrf/"
+      ],
+      "status": "approved by agency, doctor to check spoken claims"
+    },
+    {
+      "id": "Q9Td5rsJ1Co",
+      "title": "A simple skin care routine",
+      "oldTitle": "Skin Care Routine by Dr Saloni Sinha",
+      "topic": "skin care",
+      "pages": [
+        "/skin-library/"
+      ],
+      "status": "approved by agency, doctor to check spoken claims"
+    },
+    {
+      "id": "vgCIT3EPbbc",
+      "title": "Laser hair removal: when to start",
+      "oldTitle": "Laser Hair Removal - Start When? Permanent or Not? Full Guide",
+      "topic": "laser hair reduction",
+      "pages": [
+        "/treatments/laser-hair-reduction/"
+      ],
+      "status": "HOLD: do not publish until Dr. Saloni confirms she makes no 'permanent' claim in the video. Order based match, ID not verified"
+    },
+    {
+      "id": "1dYckHFSnfI",
+      "title": "UNKNOWN: confirm which video this is",
+      "oldTitle": "Carbon Peel / Laser OR Acne Treatment at Aishanya (one link was sent for both)",
+      "topic": "peels or acne",
+      "pages": [],
+      "status": "HOLD: identify the video, then Dr. Saloni to confirm no results or claims"
+    }
+  ]
+}
