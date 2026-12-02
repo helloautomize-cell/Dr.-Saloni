@@ -31,7 +31,7 @@ export const site = {
   whatsapp: ok("+91 70422 27844"),
   email: ok("aishanyaaestheticcentre@gmail.com"),
   mapsUrl: ok("https://maps.app.goo.gl/TSxDVEg4cB4HKGJX9"),
-  domain: ok("aishanyaaesthetic.com"),
+  domain: ok("www.aishanyaaesthetic.in"),
   socials: {
     instagram: ok("https://instagram.com/aishanya.aesthetic.centre"),
     facebook: ok("https://facebook.com/AishanyaAestheticCentre"),

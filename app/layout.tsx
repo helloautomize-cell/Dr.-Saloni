@@ -148,7 +148,7 @@ export const metadata: Metadata = {
   },
   description:
     "Rhinoplasty, face lift, eyelid surgery, Botox, fillers and thread lifts with ENT and facial aesthetic surgeon Dr. Saloni Sinha at Aishanya Aesthetic Centre, Janakpuri, New Delhi.",
-  metadataBase: new URL("https://aishanyaaesthetic.com"),
+  metadataBase: new URL(BASE),
   openGraph: {
     siteName: "Aishanya Aesthetic Centre",
     type: "website",

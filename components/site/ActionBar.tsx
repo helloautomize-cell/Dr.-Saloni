@@ -21,7 +21,7 @@ export function ActionBar() {
   const pathname = usePathname();
   const wa = waHref(
     site.whatsapp.value,
-    `Hello, I am looking at ${pageName(pathname ?? "/")} on aishanyaaesthetic.com and would like to book a consultation.`,
+    `Hello, I am looking at ${pageName(pathname ?? "/")} on ${site.domain.value} and would like to book a consultation.`,
   );
   return (
     <>
