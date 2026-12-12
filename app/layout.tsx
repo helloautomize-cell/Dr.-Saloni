@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import { Figtree, Instrument_Serif, Noto_Sans_Devanagari, Mrs_Saint_Delafield } from "next/font/google";
 import "./globals.css";
 import { Sprite } from "@/components/art/sprite";
+import { ArticleSprite } from "@/components/art/article-sprite";
 import { SiteEffects } from "@/components/fx/SiteEffects";
 import { ProgressBar } from "@/components/site/ProgressBar";
 import { TopBar } from "@/components/site/TopBar";
@@ -176,6 +177,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           dangerouslySetInnerHTML={{ __html: JSON.stringify(SITE_SCHEMA) }}
         />
         <Sprite />
+        <ArticleSprite />
         <SiteEffects />
         <ProgressBar />
         <TopBar />
