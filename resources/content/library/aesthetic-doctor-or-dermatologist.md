@@ -22,7 +22,7 @@ faqs:
   - q: "Who should I see for hair fall?"
     a: "Start with a doctor who will look for the cause before offering treatment. Hair fall often comes from thyroid problems, low iron, vitamin D deficiency, recent illness, PCOS or genetics. Blood tests and a scalp examination come first. Treatments like PRP are considered only after that."
   - q: "Does Aishanya Aesthetic Centre treat skin diseases like eczema or psoriasis?"
-    a: "The clinic focuses on facial aesthetic surgery, aesthetic skin, hair and face concerns, and minor procedures. For skin diseases such as eczema, psoriasis or vitiligo, I will usually advise you to see a dermatologist, and will explain why."
+    a: "The clinic focuses on facial aesthetic surgery, aesthetic skin, hair and face concerns, and minor procedures. Skin diseases such as eczema, psoriasis and vitiligo need a dermatologist's diagnosis and long-term medical treatment, so Dr. Saloni Sinha refers these patients to a dermatologist and explains the reason at the consultation."
 ---
 
 # Dermatologist, Aesthetic Doctor or Facial Aesthetic Surgeon: Who Should You See?
