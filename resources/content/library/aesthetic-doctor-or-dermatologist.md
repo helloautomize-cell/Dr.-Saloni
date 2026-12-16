@@ -1,11 +1,11 @@
 ---
-title: "Aesthetic Doctor or Dermatologist: Who Should You See for Skin Concerns?"
-seoTitle: "Aesthetic Doctor or Dermatologist? Who to See in Delhi"
+title: "Dermatologist, Aesthetic Doctor or Facial Aesthetic Surgeon: Who Should You See?"
+seoTitle: "Dermatologist vs Facial Aesthetic Surgeon: Who to See in Delhi"
 url: /skin-library/aesthetic-doctor-or-dermatologist/
-description: "Not sure whether to see a dermatologist or an aesthetic doctor for acne, pigmentation or wrinkles? Here is how the two differ and when each makes sense."
+description: "Not sure whether to see a dermatologist, aesthetic doctor or facial aesthetic surgeon? Here is how they differ and when each makes sense for skin, face and nose concerns."
 reviewer: "Dr. Saloni Sinha, MBBS, MS (ENT), Fellowship in Rhinoplasty, Fellowship in Facial Aesthetic Surgery, Delhi Medical Council reg. no. 57646"
 datePublished: "2026-10-14"
-lastReviewed: "17 November 2026"
+lastReviewed: "16 December 2026"
 tag: "Choosing care"
 art: t-doctor
 treatments: []
@@ -25,18 +25,19 @@ faqs:
     a: "The clinic focuses on facial aesthetic surgery, aesthetic skin, hair and face concerns, and minor procedures. For skin diseases such as eczema, psoriasis or vitiligo, I will usually advise you to see a dermatologist, and will explain why."
 ---
 
-# Aesthetic Doctor or Dermatologist: Who Should You See for Skin Concerns?
+# Dermatologist, Aesthetic Doctor or Facial Aesthetic Surgeon: Who Should You See?
 
-**Short answer:** See a dermatologist (MD, DVD or DNB in Dermatology) for skin disease such as eczema, psoriasis, fungal infection, vitiligo or a rash that will not settle. An aesthetic doctor is a registered medical doctor with extra training in procedures such as lasers, peels, injectables and scar work, and focuses on how skin, hair and face look. Many concerns, like acne, pigmentation and hair fall, sit in between. What matters most is that a qualified doctor examines you before any treatment is chosen.
+**Short answer:** See a dermatologist (MD, DVD or DNB in Dermatology) for skin disease such as eczema, psoriasis, fungal infection, vitiligo or a rash that will not settle. An aesthetic doctor is a registered medical doctor with extra training in procedures such as lasers, peels, injectables and scar work, and focuses on how skin, hair and face look. A facial aesthetic surgeon is a surgeon trained in operations on the face, such as rhinoplasty, face lift and eyelid surgery. Many concerns, like acne, pigmentation and hair fall, sit in between. What matters most is that a qualified doctor examines you before any treatment is chosen.
 
 | Key facts | |
 |---|---|
 | Dermatologist | MBBS plus a postgraduate degree in dermatology (MD, DVD or DNB) |
 | Aesthetic doctor | MBBS, often with a postgraduate degree in another field, plus formal training in aesthetic medicine |
+| Facial aesthetic surgeon | MBBS plus a surgical postgraduate degree (such as an MS in ENT), plus fellowship training in facial aesthetic surgery |
 | Cosmetologist | Not a protected medical title in India. Ask what the person's actual degree is |
 | Overlap | Acne, acne scars, pigmentation, hair fall, moles and warts |
 | What to check | Medical degree, state medical council registration, who performs the procedure |
-| At Aishanya | Dr. Saloni Sinha, MBBS, MS (ENT), Fellowships in Rhinoplasty and Facial Aesthetic Surgery, DMC Reg. No. 57646 |
+| At Aishanya | Dr. Saloni Sinha, facial aesthetic surgeon (not a dermatologist): MBBS, MS (ENT), Fellowships in Rhinoplasty and Facial Aesthetic Surgery, DMC Reg. No. 57646 |
 
 ## What is the difference between a dermatologist and an aesthetic doctor?
 
@@ -45,6 +46,8 @@ A dermatologist has a postgraduate degree in dermatology and treats diseases of 
 In India, a dermatologist has completed MBBS and then an MD in Dermatology, Venereology and Leprosy, a DVD diploma or a DNB. Their training covers the full range of skin disease, from childhood eczema to autoimmune blistering conditions and skin infections.
 
 Aesthetic medicine is a newer field. Doctors come to it from several backgrounds, such as general medicine, ENT, dermatology, plastic surgery and gynaecology, and then take formal training in lasers, chemical peels, injectables, microneedling and minor procedures. The quality of that training varies a great deal, so it is fair to ask where and when a doctor trained.
+
+A facial aesthetic surgeon is different from both. This is a surgeon, often trained in ENT or plastic surgery, who has done further training in surgery of the face, such as rhinoplasty, face lift, eyelid surgery and ear correction. A surgeon is the right person when the concern is the structure of the nose, eyelids, ears or face. A dermatologist is the right person when the concern is skin disease.
 
 ## When should you see a dermatologist first?
 
