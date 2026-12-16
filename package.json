@@ -9,7 +9,6 @@
     "lint": "eslint .",
     "format": "prettier --write .",
     "images": "node scripts/process-images.mjs",
-    "launch-check": "node scripts/launch-check.mjs",
     "gen": "node scripts/gen-content.mjs",
     "predev": "node scripts/gen-content.mjs",
     "prebuild": "node scripts/gen-content.mjs"
