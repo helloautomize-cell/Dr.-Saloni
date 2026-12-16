@@ -11,6 +11,8 @@ art: t-doctor
 treatments: []
 relatedArticles: [how-to-choose-an-aesthetic-clinic-in-janakpuri, medical-clinic-vs-salon-for-laser-and-peels, which-treatment-for-my-skin-concern, what-happens-at-a-first-skin-consultation, torn-earlobe-repair]
 faqs:
+  - q: "Is a facial aesthetic surgeon the same as a dermatologist?"
+    a: "No. A dermatologist holds a postgraduate degree in dermatology (MD, DVD or DNB) and treats diseases of the skin, hair and nails. A facial aesthetic surgeon is a registered doctor trained in surgery of the face, nose, ears and neck, and in procedures that improve appearance. Dr. Saloni Sinha of Aishanya Aesthetic Centre in Janakpuri, New Delhi, is a facial aesthetic surgeon, not a dermatologist. She holds an MBBS, an MS in ENT and fellowships in rhinoplasty and facial aesthetic surgery (Delhi Medical Council reg. no. 57646). For skin diseases such as eczema, psoriasis or vitiligo, she refers patients to a dermatologist."
   - q: "Is an aesthetic doctor a real doctor?"
     a: "A properly qualified aesthetic doctor is a registered medical practitioner with an MBBS degree and further training in aesthetic procedures. Not everyone offering aesthetic treatments is a doctor, though. Ask for the degree and the medical council registration number, and check that the doctor, not an assistant, examines you first."
   - q: "Should I see a dermatologist or an aesthetic doctor for acne scars?"
