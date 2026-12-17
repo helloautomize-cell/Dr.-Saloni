@@ -4,8 +4,8 @@ seoTitle: "Botox in Delhi: Uses, Safety and a First-Timer's Guide"
 url: /skin-library/botox-in-delhi-first-timers-guide/
 description: "Botox in Delhi explained: how anti-wrinkle injections work, which lines they treat, side effects, how long they last and what a first consultation covers."
 reviewer: "Dr. Saloni Sinha, MBBS, MS (ENT), Fellowship in Rhinoplasty, Fellowship in Facial Aesthetic Surgery, Delhi Medical Council reg. no. 57646"
-datePublished: "2026-12-07"
-lastReviewed: "7 December 2026"
+datePublished: "2026-12-12"
+lastReviewed: "12 December 2026"
 tag: "Face"
 art: t-vial
 treatments: [botox-anti-wrinkle-injections, dermal-fillers]

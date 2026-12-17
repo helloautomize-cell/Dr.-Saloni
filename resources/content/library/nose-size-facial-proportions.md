@@ -4,8 +4,8 @@ seoTitle: "Nose Size and Facial Proportions: How They Are Assessed"
 url: /skin-library/nose-size-facial-proportions/
 description: "How nose size and facial proportions are assessed before rhinoplasty: the angles and features doctors look at, why the chin matters, and why no ideal exists."
 reviewer: "Dr. Saloni Sinha, MBBS, MS (ENT), Fellowship in Rhinoplasty, Fellowship in Facial Aesthetic Surgery, Delhi Medical Council reg. no. 57646"
-datePublished: "2026-12-06"
-lastReviewed: "6 December 2026"
+datePublished: "2026-12-11"
+lastReviewed: "11 December 2026"
 tag: "Face"
 art: t-thirds
 treatments: [rhinoplasty]

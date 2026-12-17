@@ -4,8 +4,8 @@ seoTitle: "Ethnic Rhinoplasty for Indian Noses: Planning Around Your Face"
 url: /skin-library/ethnic-rhinoplasty-indian-nose/
 description: "Ethnic rhinoplasty for Indian noses: how skin thickness, tip support and bridge height shape planning, and why the aim is a nose that suits your own face."
 reviewer: "Dr. Saloni Sinha, MBBS, MS (ENT), Fellowship in Rhinoplasty, Fellowship in Facial Aesthetic Surgery, Delhi Medical Council reg. no. 57646"
-datePublished: "2026-12-05"
-lastReviewed: "5 December 2026"
+datePublished: "2026-12-10"
+lastReviewed: "10 December 2026"
 tag: "Face"
 art: t-nose-plan
 treatments: [rhinoplasty]

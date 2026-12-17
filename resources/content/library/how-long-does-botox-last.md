@@ -4,8 +4,8 @@ seoTitle: "How Long Does Botox Last, and When Is It Repeated?"
 url: /skin-library/how-long-does-botox-last/
 description: "How long does Botox last? Learn why the effect fades over a few months, what changes its duration and how you and your doctor decide when to repeat it."
 reviewer: "Dr. Saloni Sinha, MBBS, MS (ENT), Fellowship in Rhinoplasty, Fellowship in Facial Aesthetic Surgery, Delhi Medical Council reg. no. 57646"
-datePublished: "2026-12-08"
-lastReviewed: "8 December 2026"
+datePublished: "2026-12-13"
+lastReviewed: "13 December 2026"
 tag: "Face"
 art: t-timer
 treatments: [botox-anti-wrinkle-injections]
