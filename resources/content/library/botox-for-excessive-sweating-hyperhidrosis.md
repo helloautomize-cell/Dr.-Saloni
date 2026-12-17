@@ -4,8 +4,8 @@ seoTitle: "Botox for Excessive Sweating (Hyperhidrosis): What to Know"
 url: /skin-library/botox-for-excessive-sweating-hyperhidrosis/
 description: "Botox for excessive sweating explained: how botulinum toxin reduces underarm and palm sweating in hyperhidrosis, its limits, side effects and other options."
 reviewer: "Dr. Saloni Sinha, MBBS, MS (ENT), Fellowship in Rhinoplasty, Fellowship in Facial Aesthetic Surgery, Delhi Medical Council reg. no. 57646"
-datePublished: "2026-12-11"
-lastReviewed: "11 December 2026"
+datePublished: "2026-12-16"
+lastReviewed: "16 December 2026"
 tag: "Face"
 art: t-sweat
 treatments: [botox-anti-wrinkle-injections]

@@ -4,8 +4,8 @@ seoTitle: "Masseter Botox for Jaw Slimming and Teeth Grinding"
 url: /skin-library/masseter-botox-jaw-teeth-grinding/
 description: "Masseter Botox explained: how botulinum toxin in the jaw muscle is used for a wide jaw or teeth grinding, who may suit it, side effects and other options."
 reviewer: "Dr. Saloni Sinha, MBBS, MS (ENT), Fellowship in Rhinoplasty, Fellowship in Facial Aesthetic Surgery, Delhi Medical Council reg. no. 57646"
-datePublished: "2026-12-10"
-lastReviewed: "10 December 2026"
+datePublished: "2026-12-15"
+lastReviewed: "15 December 2026"
 tag: "Face"
 art: t-clench
 treatments: [botox-anti-wrinkle-injections]

@@ -4,8 +4,8 @@ seoTitle: "Frown Lines Between the Eyebrows (11 Lines): Options"
 url: /skin-library/frown-lines-between-eyebrows-11-lines/
 description: "Frown lines between the eyebrows, or 11 lines, explained: why they form, how Botox, fillers and skin care compare, and when no treatment is a fair choice."
 reviewer: "Dr. Saloni Sinha, MBBS, MS (ENT), Fellowship in Rhinoplasty, Fellowship in Facial Aesthetic Surgery, Delhi Medical Council reg. no. 57646"
-datePublished: "2026-12-09"
-lastReviewed: "9 December 2026"
+datePublished: "2026-12-14"
+lastReviewed: "14 December 2026"
 tag: "Face"
 art: t-brow-lines
 treatments: [botox-anti-wrinkle-injections, dermal-fillers]
