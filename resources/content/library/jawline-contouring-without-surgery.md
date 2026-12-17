@@ -4,8 +4,8 @@ seoTitle: "Jawline Contouring Without Surgery: What Options Can Do"
 url: /skin-library/jawline-contouring-without-surgery/
 description: "Jawline contouring without surgery: why a jawline looks soft, what filler and thread lifts can and cannot do, how long effects last and the risks involved."
 reviewer: "Dr. Saloni Sinha, MBBS, MS (ENT), Fellowship in Rhinoplasty, Fellowship in Facial Aesthetic Surgery, Delhi Medical Council reg. no. 57646"
-datePublished: "2026-12-04"
-lastReviewed: "4 December 2026"
+datePublished: "2026-12-09"
+lastReviewed: "9 December 2026"
 tag: "Face"
 art: t-jaw
 treatments: [dermal-fillers, thread-lift, face-lift]

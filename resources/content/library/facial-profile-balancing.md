@@ -4,8 +4,8 @@ seoTitle: "Facial Profile Balancing: Nose, Chin and Jawline Together"
 url: /skin-library/facial-profile-balancing/
 description: "Facial profile balancing looks at how the nose, chin and jawline relate. Learn how a profile is assessed and the surgical and non-surgical options in Delhi."
 reviewer: "Dr. Saloni Sinha, MBBS, MS (ENT), Fellowship in Rhinoplasty, Fellowship in Facial Aesthetic Surgery, Delhi Medical Council reg. no. 57646"
-datePublished: "2026-12-01"
-lastReviewed: "1 December 2026"
+datePublished: "2026-12-06"
+lastReviewed: "6 December 2026"
 tag: "Face"
 art: t-profile
 treatments: [rhinoplasty, dermal-fillers, chin-augmentation, thread-lift, face-lift]

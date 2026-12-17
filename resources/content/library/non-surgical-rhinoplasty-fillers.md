@@ -4,8 +4,8 @@ seoTitle: "Non-Surgical Rhinoplasty: Who It Suits and How Long It Lasts"
 url: /skin-library/non-surgical-rhinoplasty-fillers/
 description: "Non-surgical rhinoplasty uses filler to smooth the nose line. Learn who it may suit, what it cannot do, how long it lasts and the risks to discuss in Delhi."
 reviewer: "Dr. Saloni Sinha, MBBS, MS (ENT), Fellowship in Rhinoplasty, Fellowship in Facial Aesthetic Surgery, Delhi Medical Council reg. no. 57646"
-datePublished: "2026-12-02"
-lastReviewed: "2 December 2026"
+datePublished: "2026-12-07"
+lastReviewed: "7 December 2026"
 tag: "Face"
 art: t-nose-filler
 treatments: [dermal-fillers, rhinoplasty]

@@ -4,8 +4,8 @@ seoTitle: "Chin Filler vs Chin Implant for a Weak or Receding Chin"
 url: /skin-library/chin-filler-vs-chin-implant/
 description: "Chin filler vs chin implant for a weak or receding chin: how each works, how long it lasts, the risks, and why the bite and nose are checked first."
 reviewer: "Dr. Saloni Sinha, MBBS, MS (ENT), Fellowship in Rhinoplasty, Fellowship in Facial Aesthetic Surgery, Delhi Medical Council reg. no. 57646"
-datePublished: "2026-12-03"
-lastReviewed: "3 December 2026"
+datePublished: "2026-12-08"
+lastReviewed: "8 December 2026"
 tag: "Face"
 art: t-chin
 treatments: [chin-augmentation, dermal-fillers]
