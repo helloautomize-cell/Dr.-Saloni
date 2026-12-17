@@ -70,7 +70,7 @@ The fine lines that fan out from the outer corners of the eyes come from the orb
 
 ### Other uses you may hear about
 
-Botulinum toxin has medical uses beyond facial lines. It is used for some cases of excessive sweating (hyperhidrosis), a skin condition usually managed by dermatologists, for enlarged jaw muscles linked to clenching or grinding (masseter muscle treatment), and in other specialties for conditions such as certain eye muscle problems and some types of muscle spasm. These uses need their own assessment, and not every clinic offers them. If one of them interests you, the right specialist can look at whether it fits your situation. The articles [Masseter Botox for Jaw Slimming and Teeth Grinding Explained](/skin-library/masseter-botox-jaw-teeth-grinding/) and [Botox for Excessive Sweating (Hyperhidrosis): What to Know](/skin-library/botox-for-excessive-sweating-hyperhidrosis/) explain two of these uses.
+Botulinum toxin has medical uses beyond facial lines. It is used for some cases of excessive sweating (hyperhidrosis), for enlarged jaw muscles linked to clenching or grinding (masseter muscle treatment), and in other specialties for conditions such as certain eye muscle problems and some types of muscle spasm. These uses need their own assessment, and not every clinic offers them. If one of them interests you, a consultation can look at whether it fits your situation. The articles [Masseter Botox for Jaw Slimming and Teeth Grinding Explained](/skin-library/masseter-botox-jaw-teeth-grinding/) and [Botox for Excessive Sweating (Hyperhidrosis): What to Know](/skin-library/botox-for-excessive-sweating-hyperhidrosis/) explain two of these uses.
 
 ## What can Botox not do?
 

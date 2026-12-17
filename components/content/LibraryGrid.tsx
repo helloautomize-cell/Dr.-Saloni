@@ -4,6 +4,7 @@ import { useState } from "react";
 import { ArticleCard } from "@/components/cards/cards";
 import { ARTICLE_TAG_ORDER, type ArticleTag } from "@/lib/article-meta";
 import type { ArticleDoc } from "@/lib/content";
+import { formatPublished } from "@/lib/format-date";
 
 /** Library grid with filter chips (client for state). */
 export function LibraryGrid({ articles }: { articles: ArticleDoc[] }) {
@@ -35,6 +36,7 @@ export function LibraryGrid({ articles }: { articles: ArticleDoc[] }) {
           <ArticleCard
             key={a.slug}
             meta={tagOf(a) ?? "Library"}
+            readTime={formatPublished(a.data.datePublished)}
             title={a.data.title}
             blurb={a.data.description}
             href={a.data.url}

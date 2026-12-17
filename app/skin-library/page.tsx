@@ -6,6 +6,7 @@ import { CtaBand } from "@/components/ui/CtaBand";
 import { LibraryGrid } from "@/components/content/LibraryGrid";
 import { getArticles } from "@/lib/content";
 import { articleHref } from "@/lib/library";
+import { formatPublished } from "@/lib/format-date";
 import { videosForPage } from "@/lib/videos";
 
 export const metadata: Metadata = {
@@ -66,6 +67,7 @@ export default function Page() {
                 <span className="lb-meta">
                   <b>Latest</b>
                   {first.data.tag ?? "Library"}
+                  {formatPublished(first.data.datePublished)}
                 </span>
                 <h2>{first.data.title}</h2>
                 <p>{first.data.description}</p>
