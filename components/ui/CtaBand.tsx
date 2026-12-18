@@ -1,4 +1,6 @@
-import { BookButton, GhostButton } from "./buttons";
+import { BookButton } from "./buttons";
+import { Icon } from "@/components/art/sprite";
+import { site, waHref } from "@/lib/site-config";
 import { Eyebrow } from "./Eyebrow";
 
 export function CtaBand({
@@ -24,9 +26,10 @@ export function CtaBand({
         </div>
         <div className="tp-band-cta">
           <BookButton href={bookHref} />
-          <GhostButton href="/visit/" icon="i-wa">
+          <a className="ghost" href={waHref(site.whatsapp.value, "Hello Dr. Saloni, I have a question about a skin treatment.")} target="_blank" rel="noopener">
+            <Icon id="i-wa" />
             Ask on WhatsApp
-          </GhostButton>
+          </a>
           <span className="tp-small">
             {small ?? (
               <>

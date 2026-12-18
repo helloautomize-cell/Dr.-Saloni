@@ -57,6 +57,12 @@ export function TreatmentPage({ doc }: { doc: TreatmentDoc }) {
       : "";
 
   const options = section("Options");
+  // Hero "See the options" jumps to #options; pages without an Options section
+  // jump to the closest equivalent (types / steps / assessment) instead.
+  const altIdx = doc.sections.findIndex((s) => /^(types|the steps|peels by|how the doctor|treatment)/i.test(s.heading));
+  const heroSecondary = options
+    ? { href: "#options", label: "See the options" }
+    : { href: `#sec-${altIdx >= 0 ? altIdx : 0}`, label: altIdx >= 0 && /^the steps/i.test(doc.sections[altIdx].heading) ? "See how it works" : "See the options" };
   const optionBlocks = options
     ? options.html
         .split(/<h3[^>]*>/)
@@ -88,6 +94,8 @@ export function TreatmentPage({ doc }: { doc: TreatmentDoc }) {
   return (
     <main className="pg pg-treatment" id="top">
       <PageHero
+        secondaryHref={heroSecondary.href}
+        secondaryLabel={heroSecondary.label}
         crumbs={[
           { label: "Home", href: "/" },
           { label: "Treatments", href: "/treatments/" },

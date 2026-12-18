@@ -19,8 +19,12 @@ export function PageHero({
   showReviewedBy = true,
   photoBleed = false,
   art,
+  secondaryHref = "#options",
+  secondaryLabel = "See the options",
 }: {
   crumbs: Crumb[];
+  secondaryHref?: string;
+  secondaryLabel?: string;
   eyebrow: string;
   title: React.ReactNode;
   lede: React.ReactNode;
@@ -59,8 +63,8 @@ export function PageHero({
           ) : null}
           <div className="tp-cta rv" style={{ ["--d" as string]: ".25s" }}>
             <BookButton href="/visit/#book" />
-            <GhostButton href="#options" icon="i-arrow">
-              See the options
+            <GhostButton href={secondaryHref} icon="i-arrow">
+              {secondaryLabel}
             </GhostButton>
           </div>
         </div>

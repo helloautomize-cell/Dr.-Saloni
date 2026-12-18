@@ -1426,3 +1426,24 @@ section.lg-body{padding-block:clamp(56px,7vw,90px) clamp(80px,10vw,130px)}
 .dqa{--dqa-book:var(--rose)}
 
 @media print{.dqa{display:none!important}}
+
+/* ── Premium CTA kit (Dec 2026): rose panel sweep, champagne arrow chip launch, WhatsApp-green ghost ── */
+@keyframes ss-launch{0%{transform:translateX(0)}45%{transform:translateX(22px)}45.1%{transform:translateX(-22px)}100%{transform:translateX(0)}}
+@keyframes ss-live{0%{box-shadow:0 0 0 0 rgba(37,211,102,.55)}70%{box-shadow:0 0 0 8px rgba(37,211,102,0)}100%{box-shadow:0 0 0 0 rgba(37,211,102,0)}}
+body .book{position:relative;isolation:isolate}
+body .book .lb{position:relative;z-index:1;gap:14px;padding-right:9px;background:transparent}
+body .book::before{content:"";position:absolute;inset:0;z-index:0;background:var(--night)}
+body .book::after{content:"";position:absolute;top:0;bottom:0;left:0;width:58px;z-index:0;background:linear-gradient(90deg,var(--rose),var(--mulberry));transition:width .55s var(--ease)}
+body .book .ic{position:relative;z-index:1;background:transparent}
+body .book:hover::after{width:100%}
+body .book .lb::after{content:"";flex:none;width:38px;height:38px;border-radius:50%;background-color:var(--champagne);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%233A1230' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12h14M13 6l6 6-6 6'/%3E%3C/svg%3E");background-size:16px 16px;background-position:center;background-repeat:no-repeat;transform:rotate(-45deg);transition:transform .4s var(--ease)}
+body .book:hover .lb::after{transform:rotate(-45deg) scale(1.08);animation:ss-chip .6s cubic-bezier(.65,0,.35,1)}
+@keyframes ss-chip{0%{background-position:center}45%{background-position:40px 50%}45.1%{background-position:-40px 50%}100%{background-position:center}}
+body .book:hover{box-shadow:0 0 0 5px rgba(179,21,111,.14),0 22px 44px -18px rgba(58,18,48,.6)}
+body .book:active{transform:scale(.97)}
+body a.ghost:has(use[href="#i-wa"]){transition:border-color .25s,background .3s,color .3s,transform .3s var(--ease),box-shadow .3s}
+body a.ghost:has(use[href="#i-wa"])::after{content:"";width:7px;height:7px;border-radius:50%;background:#25D366;animation:ss-live 1.8s infinite}
+body a.ghost:has(use[href="#i-wa"]):hover{background:var(--wa);border-color:var(--wa);color:#fff;transform:translateY(-2px);box-shadow:0 14px 30px -14px rgba(31,122,85,.7)}
+body .ghost{transition:border-color .2s,transform .3s var(--ease),box-shadow .3s}
+body .ghost:hover{transform:translateY(-2px);box-shadow:0 12px 26px -14px rgba(179,21,111,.45)}
+@media (prefers-reduced-motion:reduce){body .book:hover .lb::after,body a.ghost::after{animation:none}}

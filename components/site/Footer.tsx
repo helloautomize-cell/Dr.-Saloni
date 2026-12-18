@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { Icon } from "@/components/art/sprite";
 import { CookieSettings } from "./CookieSettings";
+import { site, waHref } from "@/lib/site-config";
 
 export function Footer() {
   return (
@@ -19,10 +20,10 @@ export function Footer() {
             </span>
             <span className="lb">Book a consultation</span>
           </Link>
-          <Link className="ghost" href="/visit/">
+          <a className="ghost" href={waHref(site.whatsapp.value, "Hello Dr. Saloni, I would like to book a consultation.")} target="_blank" rel="noopener">
             <Icon id="i-wa" />
             WhatsApp
-          </Link>
+          </a>
         </div>
         <div className="foot-grid">
           <div style={{ display: "grid", gap: 18, alignContent: "start" }}>
