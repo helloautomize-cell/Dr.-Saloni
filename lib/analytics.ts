@@ -20,8 +20,10 @@ export function useAnalytics() {
     s.async = true;
     document.head.appendChild(s);
     (window as unknown as Record<string, unknown>).dataLayer = [];
-    const gtag = (...args: unknown[]) => {
-      ((window as unknown as Record<string, unknown[]>).dataLayer as unknown[]).push(args);
+    // gtag.js only reads Arguments objects, not arrays.
+    const gtag = function (..._args: unknown[]) {
+      // eslint-disable-next-line prefer-rest-params
+      ((window as unknown as Record<string, unknown[]>).dataLayer as unknown[]).push(arguments);
     };
     gtag("js", new Date());
     gtag("config", GA_ID, { anonymize_ip: true });

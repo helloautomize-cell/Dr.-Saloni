@@ -116,7 +116,7 @@ const nextConfig: NextConfig = {
           "img-src 'self' data: https:",
           "font-src 'self'",
           "frame-src https://www.youtube-nocookie.com https://www.google.com https://maps.google.com",
-          "connect-src 'self' https://www.google-analytics.com https://region1.google-analytics.com",
+          "connect-src 'self' https://www.google-analytics.com https://region1.google-analytics.com https://*.google-analytics.com https://*.analytics.google.com",
           "frame-ancestors 'none'",
           "base-uri 'self'",
           "form-action 'self'",
