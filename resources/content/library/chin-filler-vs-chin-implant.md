@@ -7,7 +7,7 @@ reviewer: "Dr. Saloni Sinha, MBBS, MS (ENT), Fellowship in Rhinoplasty, Fellowsh
 datePublished: "2026-12-08"
 lastReviewed: "8 December 2026"
 tag: "Face"
-art: t-chin
+art: t-chin-profile
 treatments: [chin-augmentation, dermal-fillers]
 relatedArticles: [facial-profile-balancing, non-surgical-rhinoplasty-fillers, jawline-contouring-without-surgery, nose-size-facial-proportions]
 about:
