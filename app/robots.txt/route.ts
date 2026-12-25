@@ -2,7 +2,8 @@ import { site } from "@/lib/site-config";
 
 // robots.txt: every search engine, AI assistant and link-preview crawler
 // is welcome to read the whole site. Only server endpoints are excluded.
-const DISALLOW = ["/api/", "/thank-you/"];
+// /*?_rsc= : Next.js page-data payloads fetched when links prefetch; not pages, they only used up crawl.
+const DISALLOW = ["/api/", "/thank-you/", "/*?_rsc="];
 
 const BOTS = [
   // Search engines

@@ -77,7 +77,19 @@ export default function Page() {
               </span>
             </a>
           )}
-          <LibraryGrid articles={rest} />
+          <LibraryGrid
+            articles={rest.map((a) => ({
+              slug: a.slug,
+              data: {
+                tag: a.data.tag,
+                datePublished: a.data.datePublished,
+                title: a.data.title,
+                description: a.data.description,
+                url: a.data.url,
+                art: a.data.art,
+              },
+            }))}
+          />
           {videos.length > 0 && (
             <div className="vr" style={{ marginTop: 56 }}>
               {videos.map((video, i) => (

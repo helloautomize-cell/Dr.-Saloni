@@ -79,7 +79,8 @@ export function md(text: string) {
 
 export function splitSections(body: string): { intro: string; sections: Section[] } {
   // drop the leading # title (frontmatter already has it)
-  const cleaned = body.replace(/^#\s+[^\n]*\n/, "").trim();
+  // (trim first: gray-matter can leave blank lines before the title)
+  const cleaned = body.trim().replace(/^#\s+[^\n]*(\n|$)/, "").trim();
   const parts = cleaned.split(/^## /m);
   const intro = parts[0].trim();
   const sections: Section[] = parts.slice(1).map((p) => {

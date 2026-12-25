@@ -3,13 +3,18 @@
 import { useState } from "react";
 import { ArticleCard } from "@/components/cards/cards";
 import { ARTICLE_TAG_ORDER, type ArticleTag } from "@/lib/article-meta";
-import type { ArticleDoc } from "@/lib/content";
 import { formatPublished } from "@/lib/format-date";
 
+/** Only what a card needs, so the page does not ship every article's full text to the browser. */
+export type LibraryCardData = {
+  slug: string;
+  data: { tag?: ArticleTag; datePublished?: string; title: string; description: string; url: string; art?: string };
+};
+
 /** Library grid with filter chips (client for state). */
-export function LibraryGrid({ articles }: { articles: ArticleDoc[] }) {
+export function LibraryGrid({ articles }: { articles: LibraryCardData[] }) {
   const [filter, setFilter] = useState<ArticleTag | "All">("All");
-  const tagOf = (a: ArticleDoc) => a.data.tag;
+  const tagOf = (a: LibraryCardData) => a.data.tag;
   const chips: (ArticleTag | "All")[] = [
     "All",
     ...ARTICLE_TAG_ORDER.filter((t) => articles.some((a) => tagOf(a) === t)),
