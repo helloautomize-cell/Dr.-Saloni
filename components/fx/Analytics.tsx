@@ -4,8 +4,8 @@ import { useEffect } from "react";
 import { useAnalytics, track } from "@/lib/analytics";
 
 /**
- * Consent-gated analytics + delegated click tracking.
- * Elements with data-track="event_name" fire a GA4 event only after Accept.
+ * Analytics (Consent Mode v2 advanced) + delegated click tracking.
+ * Elements with data-track="event_name" fire a GA4 event; cookie-free until Accept.
  */
 export function Analytics() {
   useAnalytics();

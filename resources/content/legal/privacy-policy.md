@@ -15,7 +15,7 @@ Aishanya Aesthetic Centre, a sole proprietorship of Dr. Saloni Sinha, Room No. 1
 
 ## What we collect
 
-Name, phone number, email and the preferred time you give in forms. We ask you not to share medical details in web forms. Basic usage data is collected only if you accept analytics cookies.
+Name, phone number, email and the preferred time you give in forms. We ask you not to share medical details in web forms. Analytics cookies are set only if you accept them. If you decline, Google Analytics still receives anonymous, cookie-free signals that a page was visited, with no ID linked to you.
 
 ## Why we use it
 
@@ -35,7 +35,7 @@ You can ask to see, correct or delete your data, withdraw consent, or make a gri
 
 ## Cookies
 
-Nothing non essential starts until you accept. You can change your choice any time.
+Analytics cookies are set only if you accept. If you decline, Google Analytics still receives anonymous, cookie-free signals that a page was visited, with no ID linked to you. You can change your choice any time.
 
 ## Children
 

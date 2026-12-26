@@ -3,7 +3,7 @@
 import { useConsent, setConsent } from "@/lib/consent";
 
 /**
- * Cookie consent banner. Nothing third-party loads before Accept;
+ * Cookie consent banner. Analytics cookies wait for Accept (Consent Mode v2 advanced);
  * Reject carries the same visual weight as Accept.
  */
 export function CookieBanner() {
@@ -14,8 +14,8 @@ export function CookieBanner() {
       <div className="ck-txt">
         <strong>Your privacy</strong>
         <p>
-          We use a few cookies to understand how the site is used. Nothing starts until you
-          choose. Read the{" "}
+          We use a few cookies to understand how the site is used, only if you accept.
+          {" "}If you decline, Google Analytics still receives anonymous, cookie-free signals that a page was visited, with no ID linked to you. Read the{" "}
           <a href="/privacy-policy/">privacy policy</a>.
         </p>
       </div>
